@@ -1,0 +1,46 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Broker.Models
+{
+    public class CuestionarioCompleto
+    {
+        public int edad { get; set; }
+        public string uso_credito { get; set; }
+        public string tipo_persona { get; set; }
+        public string con_agente { get; set; }
+        public string nameAgent { get; set; }
+        public string emailAgent { get; set; }
+        public string realStateDevelopment { get; set; }
+        public string mobileAgent { get; set; }
+        public string afiliacion { get; set; }
+        public string beneficio_afiliacion { get; set; }
+        public decimal monto_afiliacion { get; set; }
+        public string con_coacreditado { get; set; }
+        public string quien { get; set; }
+        public decimal valor_credito { get; set; }
+        public decimal ahorro_credito { get; set; }
+        public decimal monto_mens_cred { get; set; }
+        public decimal ingreso_bruto { get; set; }
+        public decimal ingreso_coacreditado { get; set; }
+        public string demuestro_ingresos { get; set; }
+        public string demuestro_ingresos_coa { get; set; }
+        public int plazo_credito { get; set; }
+        public string banco { get; set; }
+        public string gn1 { get; set; }
+        public string gn2 { get; set; }
+        public string tile { get; set; }
+        public int idCliente { get; set; }
+        public int idCuestionario { get; set; }
+        public int idBuro { get; set; }
+        public int buro { get; set; }
+        public int diagnosticado { get; set; }
+        public int ejecutivo { get; set; }
+        public bool conBuro { get; set; }
+        public int Ejecutivo { get; set; }
+        public string Proyecto { get; set; }
+        public string Etapa { get; set; }
+        public string ValorCredito { get; set; }
+    }
+}

@@ -1,0 +1,43 @@
+{
+  "ExtendedData": {
+    "inputs": [
+      "http://107.161.67.177:89/CirculoCredito.svc"
+    ],
+    "collectionTypes": [
+      "System.Array",
+      "System.Collections.Generic.Dictionary`2"
+    ],
+    "namespaceMappings": [
+      "*, CirculoCreditoWS"
+    ],
+    "references": [
+      "BouncyCastle.Crypto, {Portable.BouncyCastle, 1.9.0}",
+      "D:\\Crediteka\\Broker Crediteka Back\\Broker.DataAccess\\bin\\Release\\netcoreapp3.1\\Broker.Models.dll",
+      "Dapper, {Dapper, 2.0.123}",
+      "Google.Protobuf, {Google.Protobuf, 3.19.4}",
+      "K4os.Compression.LZ4, {K4os.Compression.LZ4, 1.2.6}",
+      "K4os.Compression.LZ4.Streams, {K4os.Compression.LZ4.Streams, 1.2.6}",
+      "K4os.Hash.xxHash, {K4os.Hash.xxHash, 1.0.6}",
+      "MySql.Data, {MySql.Data, 8.0.30}",
+      "System.Configuration.ConfigurationManager, {System.Configuration.ConfigurationManager, 4.4.1}",
+      "System.Reflection.DispatchProxy, {System.Reflection.DispatchProxy, 4.5.0}",
+      "System.Runtime.CompilerServices.Unsafe, {System.Runtime.CompilerServices.Unsafe, 5.0.0}",
+      "System.Security.AccessControl, {System.Security.AccessControl, 4.7.0}",
+      "System.Security.Cryptography.Xml, {System.Security.Cryptography.Xml, 4.5.0}",
+      "System.Security.Permissions, {System.Security.Permissions, 4.7.0}",
+      "System.Security.Principal.Windows, {System.Security.Principal.Windows, 4.7.0}",
+      "System.ServiceModel, {System.ServiceModel.Primitives, 4.7.0}",
+      "System.ServiceModel.Duplex, {System.ServiceModel.Duplex, 4.7.0}",
+      "System.ServiceModel.Http, {System.ServiceModel.Http, 4.7.0}",
+      "System.ServiceModel.NetTcp, {System.ServiceModel.NetTcp, 4.7.0}",
+      "System.ServiceModel.Primitives, {System.ServiceModel.Primitives, 4.7.0}",
+      "System.ServiceModel.Security, {System.ServiceModel.Security, 4.7.0}",
+      "System.Text.Encoding.CodePages, {System.Text.Encoding.CodePages, 4.4.0}",
+      "System.Windows.Extensions, {System.Windows.Extensions, 4.7.0}",
+      "Ubiety.Dns.Core, {MySql.Data, 8.0.30}",
+      "ZstdNet, {MySql.Data, 8.0.30}"
+    ],
+    "targetFramework": "netcoreapp3.1",
+    "typeReuseMode": "All"
+  }
+}

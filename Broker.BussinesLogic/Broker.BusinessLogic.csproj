@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Business\CirculoCreditoBusiness.cs" />
+    <Compile Remove="Business\DiagnosticadorBusiness.cs" />
+    <Compile Remove="Interfaces\ICirculoCreditoBusiness.cs" />
+    <Compile Remove="Interfaces\IDiagnosticadorBusiness.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.2.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="6.0.10" />
+    <PackageReference Include="MimeKit" Version="3.4.2" />
+    <PackageReference Include="NETCore.MailKit" Version="2.1.0" />
+    <PackageReference Include="RestSharp" Version="110.2.0" />
+    <PackageReference Include="Twilio" Version="5.81.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Broker.DataAccess\Broker.DataAccess.csproj" />
+    <ProjectReference Include="..\Broker.Entities\Broker.Models.csproj" />
+  </ItemGroup>
+
+</Project>
